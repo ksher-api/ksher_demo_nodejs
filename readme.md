@@ -4,14 +4,14 @@
 This project is an example implementation for **Node.js** using the **Ksher SDK**.  
 For full API documentation, please visit: [api.ksher.net](http://api.ksher.net)
 
-You can check [npm SDK NodeJs](https://www.npmjs.com/package/@kshersolution/ksher) or visit [Github ksher_sdk_nodejs repo](https://github.com/ksher-solutions/ksher_sdk_nodejs) to check only package files
+You can check [npm SDK NodeJs](https://www.npmjs.com/package/@kshersolution/ksher) or visit [Github ksher_sdk_nodejs repo](https://github.com/ksher-api/ksher_sdk_nodejs) to check only package files
 
 ## 📦 SDK Resources
 
 | Language      | Repository                                                                                                                                                                                  |
 | ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Node.js**   | [ksher_sdk_nodejs](https://github.com/ksher-solutions/ksher_sdk_nodejs) [![Version](https://img.shields.io/npm/v/@kshersolution/ksher)](https://www.npmjs.com/package/@kshersolution/ksher) |
-| **Python**    | [ksher_sdk_python](https://github.com/ksher-solutions/ksher_sdk_python) [![Version](https://img.shields.io/pypi/v/ksher)](https://pypi.org/project/ksher/)                                  |
+| **Node.js**   | [ksher_sdk_nodejs](https://github.com/ksher-api/ksher_sdk_nodejs) [![Version](https://img.shields.io/npm/v/@kshersolution/ksher)](https://www.npmjs.com/package/@kshersolution/ksher) |
+| **Python**    | [ksher_sdk_python](https://github.com/ksher-api/ksher_sdk_python) [![Version](https://img.shields.io/pypi/v/ksher)](https://pypi.org/project/ksher/)                                  |
 | **Java**      | [ksher-sdk/java](https://github.com/ksher-api/ksher-sdk/tree/master/java)                                                                                                                   |
 | **Go**        | [ksher-sdk/go](https://github.com/ksher-api/ksher-sdk/tree/master/go)                                                                                                                       |
 | **PHP**       | [ksher-sdk/php](https://github.com/ksher-api/ksher-sdk/tree/master/php)                                                                                                                     |
@@ -26,7 +26,7 @@ node -v
 ```
 2. **Clone the Demo Repository**
 ```shell
-git clone https://github.com/ksher-solutions/ksher_demo_nodejs.git
+git clone https://github.com/ksher-api/ksher_demo_nodejs.git
 ```
 3. **Install Dependencies**
 ```shell
@@ -41,7 +41,7 @@ npm install @kshersolution/ksher
 
 **Option 2: Use Local SDK**
 ```shell
-git clone https://github.com/ksher-solutions/ksher_sdk_nodejs
+git clone https://github.com/ksher-api/ksher_sdk_nodejs
 sudo npm link ./ksher_sdk_nodejs
 ```
 ## 🔧 Setup Configuration
