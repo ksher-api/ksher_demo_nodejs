@@ -50,8 +50,11 @@ Example:
 ```js
 const appid ="mch35000"; // your appid
 const privatekey = "/Users/xxxxx/repo/ksher_demo_nodejs/Mch35000_PrivateKey.pem"; // privatekey path
+const publickey = "/Users/xxxxx/repo/ksher_demo_nodejs/ksher_pubkey.pem"; // Ksher public key path: please contact Ksher to get the Ksher public key
 const port = 3000; // port use to run demo
 ```
+
+The Ksher public key is not included in the SDK. Please contact Ksher to get the Ksher public key.
 
 ## ▶️ Run the Example
 Start the demo:

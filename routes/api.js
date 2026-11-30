@@ -4,7 +4,7 @@ var bodyParser = require('body-parser')
 const config = require('./config')
 var router = express.Router();
 
-const sdk = new KsherPay(config.appid, config.privatekey)
+const sdk = new KsherPay(config.appid, config.privatekey, config.publickey)
 // sdk.ksherSignVersion = "V2";
 
 /* GET home page. */
